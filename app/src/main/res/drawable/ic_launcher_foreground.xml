@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clay pot icon -->
+    <path
+        android:fillColor="#F5E6D3"
+        android:pathData="M44,35 C36,42 34,55 38,65 C40,70 46,73 54,73 C62,73 68,70 70,65 C74,55 72,42 64,35 C60,32 48,32 44,35 Z"/>
+    <path
+        android:fillColor="#B85C38"
+        android:pathData="M42,33 C42,30 46,28 54,28 C62,28 66,30 66,33 C66,36 62,37 54,37 C46,37 42,36 42,33 Z"/>
+    <path
+        android:fillColor="#C97B63"
+        android:pathData="M39,52 L69,52"
+        android:strokeWidth="1.5"
+        android:strokeColor="#D4A574"/>
+    <path
+        android:fillColor="#C97B63"
+        android:pathData="M38,56 L70,56"
+        android:strokeWidth="1"
+        android:strokeColor="#D4A574"/>
+</vector>
