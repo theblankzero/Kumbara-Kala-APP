@@ -200,61 +200,52 @@ object ArtisanDataProvider {
                     "Water Pots" to
                             listOf(
                                     "https://images.unsplash.com/photo-1610701596007-11502861dcfa",
-                                    "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+
                                     "https://images.pexels.com/photos/4207892/pexels-photo-4207892.jpeg",
-                                    "https://images.pexels.com/photos/2693212/pexels-photo-2693212.jpeg",
-                                    "https://cdn.pixabay.com/photo/2016/11/29/05/08/pottery-1867750_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2017/08/06/00/09/pot-2587840_1280.jpg",
+
                                     "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261",
-                                    "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e",
-                                    "https://images.pexels.com/photos/671956/pexels-photo-671956.jpeg",
-                                    "https://cdn.pixabay.com/photo/2019/09/22/16/20/pottery-4495943_1280.jpg",
-                                    "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+
+
+
                                     "https://images.pexels.com/photos/175711/pexels-photo-175711.jpeg",
-                                    "https://cdn.pixabay.com/photo/2020/05/24/17/09/pottery-5212428_1280.jpg",
+
                                     "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61",
-                                    "https://images.pexels.com/photos/5379213/pexels-photo-5379213.jpeg",
-                                    "https://cdn.pixabay.com/photo/2015/09/05/21/51/pottery-925214_1280.jpg",
+
+
                                     "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
                                     "https://images.pexels.com/photos/4207905/pexels-photo-4207905.jpeg",
-                                    "https://cdn.pixabay.com/photo/2016/03/27/22/16/pottery-1283948_1280.jpg",
-                                    "https://images.unsplash.com/photo-1473448912268-2022ce9509d8"
+
                             ),
                     "Clay Cookware" to
                             listOf(
                                     "https://images.unsplash.com/photo-1547592180-85f173990554",
-                                    "https://images.unsplash.com/photo-1514986888952-8cd320577b68",
+
                                     "https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg",
                                     "https://images.pexels.com/photos/628776/pexels-photo-628776.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/05/07/08/56/pottery-2291912_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2016/11/18/15/07/pottery-1838668_1280.jpg",
+
                                     "https://images.unsplash.com/photo-1496116218417-1a781b1c416c",
-                                    "https://images.unsplash.com/photo-1464306076886-da185f6a9d05",
-                                    "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg",
-                                    "https://cdn.pixabay.com/photo/2018/01/17/07/06/lunch-3089857_1280.jpg",
+
+
                                     "https://images.unsplash.com/photo-1526318896980-cf78c088247c",
                                     "https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg",
-                                    "https://cdn.pixabay.com/photo/2020/04/29/18/09/cooking-5110105_1280.jpg",
+
                                     "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
-                                    "https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/01/26/02/06/platter-2009590_1280.jpg",
+
+
                                     "https://images.unsplash.com/photo-1490645935967-10de6ba17061",
                                     "https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/06/02/18/24/pottery-2367029_1280.jpg",
+
                                     "https://images.unsplash.com/photo-1515003197210-e0cd71810b5f"
                             ),
                     "Tea Cups" to
                             listOf(
-                                    "https://images.unsplash.com/photo-1514228742587-6b1558fcf93a",
                                     "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085",
                                     "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg",
-                                    "https://images.pexels.com/photos/1251175/pexels-photo-1251175.jpeg",
-                                    "https://cdn.pixabay.com/photo/2016/11/29/12/54/tea-1869721_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2017/05/31/18/38/tea-2367018_1280.jpg",
+
                                     "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
                                     "https://images.unsplash.com/photo-1445116572660-236099ec97a0",
                                     "https://images.pexels.com/photos/230477/pexels-photo-230477.jpeg",
-                                    "https://cdn.pixabay.com/photo/2015/07/02/10/22/tea-828611_1280.jpg",
+
                                     "https://images.unsplash.com/photo-1459755486867-b55449bb39ff",
                                     "https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg",
                                     "https://cdn.pixabay.com/photo/2018/01/11/08/33/tea-3074735_1280.jpg",
@@ -268,16 +259,16 @@ object ArtisanDataProvider {
                             ),
                     "Decorative Pots" to
                             listOf(
-                                    "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b",
-                                    "https://images.unsplash.com/photo-1517705008128-361805f42e86",
-                                    "https://images.pexels.com/photos/1084199/pexels-photo-1084199.jpeg",
-                                    "https://images.pexels.com/photos/6208086/pexels-photo-6208086.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/08/02/01/01/pottery-2569675_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2016/11/29/04/17/ceramics-1867395_1280.jpg",
-                                    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+                                    "https://www.shahisajawat.com/cdn/shop/files/Photo_1727293262606_1024x1024.jpg?v=1727293347",
+                                    "https://galorehome.com/cdn/shop/files/GH3nature_650x_crop_center.jpg?v=1750460359",
+                                    "https://images.thdstatic.com/productImages/b572d7c79e8b4c7492ce672e5bc37425/svn/stone-finish-sapcrete-plant-pots-15sa022bcd0x-2-64_600.jpg",
+                                    "https://cdn.shopify.com/s/files/1/0632/2526/6422/files/buy-product-title-at-vaaree-online_49a85209-6f87-42fa-9c2f-436210cec66b.jpg?v=1742276992",
+                                    "https://m.media-amazon.com/images/I/7116++B50ML._AC_UF894,1000_QL80_.jpg",
+                                    "https://ikiru.in/cdn/shop/products/buy-planter-fiberglass-planter-for-indoor-and-outdoor-decor-or-white-flower-pot-for-home-decor-and-gift-by-muun-home-on-ikiru-online-store-1.jpg?v=1739200620&width=1426",
+                                    "https://harshdeepindia.com/wp-content/uploads/2023/10/house-planters-1-new.webp",
                                     "https://images.unsplash.com/photo-1519710164239-da123dc03ef4",
-                                    "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg",
-                                    "https://cdn.pixabay.com/photo/2020/03/27/15/17/vase-4977568_1280.jpg",
+                                    "https://www.palasa.co.in/cdn/shop/files/Untitled_design-2.jpg?v=1705736990&width=1500",
+                                    "https://harshdeepindia.com/wp-content/uploads/2024/12/milano-outdoor-high-round-planters-first-shot.webp",
                                     "https://images.unsplash.com/photo-1494526585095-c41746248156",
                                     "https://images.pexels.com/photos/5825579/pexels-photo-5825579.jpeg",
                                     "https://cdn.pixabay.com/photo/2015/11/07/11/20/pottery-1031117_1280.jpg",
@@ -291,26 +282,19 @@ object ArtisanDataProvider {
                             ),
                     "Terracotta Lamps" to
                             listOf(
-                                    "https://images.pexels.com/photos/7680760/pexels-photo-7680760.jpeg",
-                                    "https://images.pexels.com/photos/6195123/pexels-photo-6195123.jpeg",
-                                    "https://images.unsplash.com/photo-1604423043492-4136c8c04816",
-                                    "https://images.unsplash.com/photo-1604423043492-4136c8c04816",
-                                    "https://cdn.pixabay.com/photo/2019/10/25/13/23/diya-4574602_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2020/11/14/18/30/diwali-5740991_1280.jpg",
-                                    "https://images.pexels.com/photos/6195125/pexels-photo-6195125.jpeg",
-                                    "https://images.unsplash.com/photo-1631292784640-2b24be784d5d",
-                                    "https://cdn.pixabay.com/photo/2021/11/04/05/21/diwali-6766954_1280.jpg",
-                                    "https://images.pexels.com/photos/6195127/pexels-photo-6195127.jpeg",
-                                    "https://images.unsplash.com/photo-1633526543814-9718c8922b7a",
-                                    "https://cdn.pixabay.com/photo/2020/11/12/16/08/diwali-5735450_1280.jpg",
-                                    "https://images.pexels.com/photos/6195130/pexels-photo-6195130.jpeg",
-                                    "https://images.unsplash.com/photo-1633526539276-0d35c50a6481",
-                                    "https://cdn.pixabay.com/photo/2017/10/26/18/41/diwali-2892493_1280.jpg",
-                                    "https://images.pexels.com/photos/7680793/pexels-photo-7680793.jpeg",
-                                    "https://images.unsplash.com/photo-1633526564541-d93f4bc1d651",
-                                    "https://cdn.pixabay.com/photo/2020/11/14/18/29/diwali-5740987_1280.jpg",
-                                    "https://images.pexels.com/photos/6195135/pexels-photo-6195135.jpeg",
-                                    "https://images.unsplash.com/photo-1633526575204-cf2d5a0f28c4"
+                                    "https://www.terracottabysachii.com/cdn/shop/files/Sustainable_Kolkata_Terracotta_Pottery_Teaset_for_4_1.jpg?v=1723954984",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcpwBAR4po1yZyopLMCHELbPvLlHswbGGi6A&s",
+                                    "https://craftzone.in/backend/uploads/products/SKU0000000547/61755f72ecb1dfecc8e06cdf39883c77.jpeg",
+
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp5f2AjJ7azctu8lmmHNMSijHnq2pjgm--9w&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThfuq9KEaEmQBOzw_uzm0MshiGIxovuGOjMA&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgNuhV07-kbKGA4_3ZEaXeHWnv8DmEvUUkqw&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRj7_OlM63_VkdTnInhqdfPu4TruLFMkPheg&s",
+                                    "https://png.pngtree.com/png-clipart/20240702/original/pngtree-brown-clay-vase-png-image_15466465.png",
+                                    "https://static.vecteezy.com/system/resources/thumbnails/058/271/751/small/ornate-terracotta-pottery-vase-with-floral-patterns-in-traditional-ethnic-style-png.png",
+                                    "https://static.vecteezy.com/system/resources/thumbnails/059/050/839/small/handcrafted-black-and-orange-pottery-vase-with-intricate-geometric-and-floral-designs-free-png.png",
+
+                                    "https://brownliving.in/cdn/shop/files/terracotta-nawabi-pot-handcrafted-clay-multipurpose-jar-sp-5-the-handicraftian-pack-of-4-jar-containers-7518672.jpg?v=1763573386"
                             ),
                     "Clay Dinnerware" to
                             listOf(
@@ -337,12 +321,12 @@ object ArtisanDataProvider {
                             ),
                     "Handmade Bowls" to
                             listOf(
-                                    "https://images.unsplash.com/photo-1519864600265-abb23847ef2c",
-                                    "https://images.unsplash.com/photo-1529042410759-befb1204b468",
-                                    "https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg",
+                                    "https://brownliving.in/cdn/shop/files/terracotta-special-chutney-dip-bowl-handmade-clay-serving-bowl-sb-8-the-handicraftian-pack-of-8-dip-bowls-5589531.png?v=1763853540&width=1024",
+                                    "https://www.niyara.in/cdn/shop/files/IMG20230814161333.jpg?v=1692966975",
+                                    "https://www.kadamhaat.com/cdn/shop/files/handmade-coco-breakfast-bowls-4753139.jpg?v=1763036740&width=900",
                                     "https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/01/26/02/06/platter-2009590_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2018/01/17/07/06/lunch-3089857_1280.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAdr0Ow9M1teDvkHx8D_6QlMIWbg6EZN5pxQ&s",
+                                    "https://blanketcreekpottery.com/cdn/shop/files/large-1-gal-flower-shaped-ceramic-bowl-137314.jpg?v=1716988436",
                                     "https://images.unsplash.com/photo-1496116218417-1a781b1c416c",
                                     "https://images.unsplash.com/photo-1490645935967-10de6ba17061",
                                     "https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg",
@@ -361,13 +345,13 @@ object ArtisanDataProvider {
                     "Earthen Storage Containers" to
                             listOf(
                                     "https://images.unsplash.com/photo-1610701596007-11502861dcfa",
-                                    "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e",
-                                    "https://images.pexels.com/photos/4207892/pexels-photo-4207892.jpeg",
-                                    "https://images.pexels.com/photos/5379213/pexels-photo-5379213.jpeg",
-                                    "https://cdn.pixabay.com/photo/2015/09/05/21/51/pottery-925214_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2019/09/22/16/20/pottery-4495943_1280.jpg",
-                                    "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261",
-                                    "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61",
+                                    "https://blanketcreekpottery.com/cdn/shop/files/large-1-gal-flower-shaped-ceramic-bowl-137314.jpg?v=1716988436",
+                                    "https://mitticool.com/wp-content/uploads/2018/11/TW_5-450x450-PhotoRoom.png-PhotoRoom.png",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPo2Xj7abrg56nw01hck-hKGi6DVLbGpEFZw&s",
+                                    "https://thumbs.dreamstime.com/b/traditional-large-clay-grain-storage-vessel-inside-rustic-mud-house-potatoes-scattered-floor-handmade-earthen-pot-used-439816593.jpg",
+                                    "https://i.pinimg.com/736x/a3/78/40/a378405ae2e9f1e564328beb94c08885.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZP2FNLvFxZA3mCue9oslDD5pT90VxwxdHgw&s",
+                                    "https://m.media-amazon.com/images/I/71QWoyJYHrS._AC_UF894,1000_QL80_.jpg",
                                     "https://images.pexels.com/photos/671956/pexels-photo-671956.jpeg",
                                     "https://cdn.pixabay.com/photo/2016/03/27/22/16/pottery-1283948_1280.jpg",
                                     "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
@@ -429,13 +413,13 @@ object ArtisanDataProvider {
                             ),
                     "Fermentation Pots" to
                             listOf(
-                                    "https://images.unsplash.com/photo-1511910849309-0dffb8785146",
-                                    "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
-                                    "https://images.pexels.com/photos/6544373/pexels-photo-6544373.jpeg",
-                                    "https://images.pexels.com/photos/4198714/pexels-photo-4198714.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/09/26/13/42/food-2788599_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2016/03/05/19/02/soup-1239195_1280.jpg",
-                                    "https://images.unsplash.com/photo-1547592180-85f173990554",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlanjLGHhaDHkeRJ2zFCg9HgJXI-3ZdIIMCA&s",
+                                    "https://m.media-amazon.com/images/I/51PleaA0mJL._AC_UF350,350_QL50_.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA3ExCIv-jIRLdcszsyQgaVbnYPkUSzAqBNA&s",
+                                    "https://m.media-amazon.com/images/I/41x8xW-z3BL.jpg",
+                                    "https://m.media-amazon.com/images/I/61UcXFIcesL._AC_UF350,350_QL80_.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXOpSZaB8Txy3G1YOBUeqhPoJsgoWn-_Ilwg&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZOdwDGcvUWADNbP5Frx93yXHQHn-XiNj_OA&s",
                                     "https://images.unsplash.com/photo-1512621776951-a57141f2eefd",
                                     "https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg",
                                     "https://cdn.pixabay.com/photo/2018/05/07/08/44/honey-3380143_1280.jpg",
@@ -465,82 +449,49 @@ object ArtisanDataProvider {
                                     "https://images.unsplash.com/photo-1512428813834-c702c7702b78",
                                     "https://images.pexels.com/photos/2123482/pexels-photo-2123482.jpeg",
                                     "https://cdn.pixabay.com/photo/2020/05/18/15/08/flowerpot-5185451_1280.jpg",
-                                    "https://images.unsplash.com/photo-1509423350716-97f2360af9e4",
-                                    "https://images.pexels.com/photos/1400375/pexels-photo-1400375.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/01/20/15/06/orchid-1994656_1280.jpg",
-                                    "https://images.unsplash.com/photo-1515694346937-94d85e41e6f0",
-                                    "https://images.pexels.com/photos/6208081/pexels-photo-6208081.jpeg",
-                                    "https://cdn.pixabay.com/photo/2016/11/29/04/17/flowerpot-1867396_1280.jpg",
                                     "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6"
                             ),
                     "Ritual Pottery" to
                             listOf(
-                                    "https://images.unsplash.com/photo-1604423043492-4136c8c04816",
-                                    "https://images.unsplash.com/photo-1545239351-1141bd82e8a6",
-                                    "https://images.pexels.com/photos/7680760/pexels-photo-7680760.jpeg",
-                                    "https://images.pexels.com/photos/6195123/pexels-photo-6195123.jpeg",
-                                    "https://cdn.pixabay.com/photo/2019/10/25/13/23/diya-4574602_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2020/11/14/18/30/diwali-5740991_1280.jpg",
-                                    "https://images.unsplash.com/photo-1631292784640-2b24be784d5d",
-                                    "https://images.unsplash.com/photo-1601050690117-94f5f6fa4f5c",
-                                    "https://images.pexels.com/photos/6195125/pexels-photo-6195125.jpeg",
-                                    "https://cdn.pixabay.com/photo/2021/11/04/05/21/diwali-6766954_1280.jpg",
-                                    "https://images.unsplash.com/photo-1633526543814-9718c8922b7a",
-                                    "https://images.pexels.com/photos/7680793/pexels-photo-7680793.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/10/26/18/41/diwali-2892493_1280.jpg",
-                                    "https://images.unsplash.com/photo-1633526539276-0d35c50a6481",
-                                    "https://images.pexels.com/photos/6195130/pexels-photo-6195130.jpeg",
-                                    "https://cdn.pixabay.com/photo/2020/11/12/16/08/diwali-5735450_1280.jpg",
-                                    "https://images.unsplash.com/photo-1633526564541-d93f4bc1d651",
-                                    "https://images.pexels.com/photos/6195135/pexels-photo-6195135.jpeg",
-                                    "https://cdn.pixabay.com/photo/2020/11/14/18/29/diwali-5740987_1280.jpg",
-                                    "https://images.unsplash.com/photo-1633526575204-cf2d5a0f28c4"
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHpuT0xIH_s8lRBqGGm4HYd8bu1lLn9K-4yA&s",
+                                    "https://yuchengcomuseum.org/wp-content/uploads/2020/07/instagrid_2020614125322234-1-1024x1024-optimized.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-n3UKU6-6ZDA5MzAKqvSsuRPqpruhEpjVBg&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOdazPzdKpmkADsdP2qoKWmGFFDUPyqgk4dA&s",
+                                    "https://i.pinimg.com/236x/41/b9/9e/41b99ea8e46fc27425646eef87912ff4.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9W7p_VB-9gfSCWLHhzbxWsImtchCHJgVFAA&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyDl6box_nhWbChgeQpzijN6airuhX6Isv_g&s",
+                                    "https://zacke.blob.core.windows.net/stock/26218-16-small.jpg?v=63862010437523",
                             ),
                     "Village Clay Art" to
                             listOf(
-                                    "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
-                                    "https://images.unsplash.com/photo-1473448912268-2022ce9509d8",
-                                    "https://images.pexels.com/photos/4207892/pexels-photo-4207892.jpeg",
-                                    "https://images.pexels.com/photos/5379213/pexels-photo-5379213.jpeg",
-                                    "https://cdn.pixabay.com/photo/2015/09/05/21/51/pottery-925214_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2017/08/02/01/01/pottery-2569675_1280.jpg",
-                                    "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261",
-                                    "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61",
-                                    "https://images.pexels.com/photos/671956/pexels-photo-671956.jpeg",
-                                    "https://cdn.pixabay.com/photo/2016/03/27/22/16/pottery-1283948_1280.jpg",
-                                    "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e",
-                                    "https://images.pexels.com/photos/175711/pexels-photo-175711.jpeg",
-                                    "https://cdn.pixabay.com/photo/2019/09/22/16/20/pottery-4495943_1280.jpg",
-                                    "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
-                                    "https://images.pexels.com/photos/4207905/pexels-photo-4207905.jpeg",
-                                    "https://cdn.pixabay.com/photo/2020/05/24/17/09/pottery-5212428_1280.jpg",
-                                    "https://images.unsplash.com/photo-1610701596007-11502861dcfa",
-                                    "https://images.pexels.com/photos/2693212/pexels-photo-2693212.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/08/06/00/09/pot-2587840_1280.jpg",
-                                    "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlgb1igCyOFL4JQxO0nBweov4xY2TaNKCgYA&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOefrLcsIU17HNrGOwaVN3a_yq81oPwrx-BA&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXwgEvVKaZ4Rz_xzEUmxm4_2uNqooUKisfcg&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVkX2LzJOo-TuYwp1Qa-WdJGlBWGH6468zww&s",
+                                    "https://www.zwende.com/cdn/shop/files/1_065f0736-2c0e-43cf-942e-aed673d9b873.jpg?v=1755773382&width=1080",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR1gvLixJ7b6gLw6VHsfUFGse441hLJ3VP_w&s",
+                                    "https://m.media-amazon.com/images/I/71V9CrrobcL.jpg",
+                                    "https://www.memeraki.com/cdn/shop/products/My-Village-Set-of-4-Terracotta-Art-Tiles-by-Dinesh-Molela-265_800x.jpg?v=1726166313",
+                                    "https://www.memeraki.com/cdn/shop/products/MakhanchorpaintingbyDineshMolela_1_800x.jpg?v=1674850071",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR9FY6f8geGx5U6tmuu_5_2tK9gwLPKan_BQ&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgrTjfMr3lQUR2uPr2J6JeG6oyTlQCNsd5ZA&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkpFcGT2ka8lcaRjJLnJz0a1E4bYbOBxuW8w&s",
+
                             ),
                     "Tribal Pottery" to
                             listOf(
-                                    "https://images.unsplash.com/photo-1517705008128-361805f42e86",
-                                    "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b",
-                                    "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg",
-                                    "https://images.pexels.com/photos/6444263/pexels-photo-6444263.jpeg",
-                                    "https://cdn.pixabay.com/photo/2015/11/07/11/20/pottery-1031117_1280.jpg",
-                                    "https://cdn.pixabay.com/photo/2017/03/27/14/56/ceramic-2178628_1280.jpg",
-                                    "https://images.unsplash.com/photo-1494526585095-c41746248156",
-                                    "https://images.unsplash.com/photo-1519710164239-da123dc03ef4",
-                                    "https://images.pexels.com/photos/5825579/pexels-photo-5825579.jpeg",
-                                    "https://cdn.pixabay.com/photo/2020/03/27/15/17/vase-4977568_1280.jpg",
-                                    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
-                                    "https://images.pexels.com/photos/6585764/pexels-photo-6585764.jpeg",
-                                    "https://cdn.pixabay.com/photo/2018/08/14/13/23/vase-3606337_1280.jpg",
-                                    "https://images.unsplash.com/photo-1513694203232-719a280e022f",
-                                    "https://images.pexels.com/photos/6208086/pexels-photo-6208086.jpeg",
-                                    "https://cdn.pixabay.com/photo/2016/11/29/04/17/ceramics-1867395_1280.jpg",
-                                    "https://images.unsplash.com/photo-1484154218962-a197022b5858",
-                                    "https://images.pexels.com/photos/1084199/pexels-photo-1084199.jpeg",
-                                    "https://cdn.pixabay.com/photo/2017/08/02/01/01/pottery-2569675_1280.jpg",
-                                    "https://images.unsplash.com/photo-1523413651479-597eb2da0ad6"
+                                    "https://prod.wp.cdn.aws.wfu.edu/sites/417/2023/06/1-Pot-Naha-scaled.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNNJLAW9WBdUhmupl4DfIgCAkkZDRYdTDmOA&s",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP7KU8HZJIU863qtMO-N8xB2m7HEAvvduBHw&s",
+                                    "https://www.thesprucecrafts.com/thmb/Mgmyfnil7GSQEDLaYctPvEMxrNM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-478319994-4b90743d15634560acd7c4ba383810df.jpg",
+                                    "https://m.media-amazon.com/images/I/81BN5Brmj1L._AC_UF894,1000_QL80_.jpg",
+                                    "https://5.imimg.com/data5/ANDROID/Default/2022/1/MH/UG/MY/65448654/product-jpeg.jpg",
+                                    "https://www.shutterstock.com/image-photo/12th-december-2025-kolkata-west-260nw-2748731477.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbf5cG6YpEBxQz7tNbCY0NZXSFxjJ3ykS_NQ&s",
+                                    "https://i.pinimg.com/736x/fe/f6/f7/fef6f7ee0cc06817067eb6d99a6414d1.jpg",
+                                    "https://i.pinimg.com/236x/47/84/0b/47840bc264ec94c2a241c9c0ca064c49.jpg",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwazsO8QkqQvJ62jjtkS03PtBc6TTOw-O-Wg&s",
+
                             ),
                     "Clay Pot Hero Images" to
                             listOf(
@@ -659,7 +610,7 @@ object ArtisanDataProvider {
                             ),
                     "Pottery Makers" to
                             listOf(
-                                    "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+                                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwazsO8QkqQvJ62jjtkS03PtBc6TTOw-O-Wg&s",
                                     "https://images.unsplash.com/photo-1473448912268-2022ce9509d8",
                                     "https://images.pexels.com/photos/4207892/pexels-photo-4207892.jpeg",
                                     "https://images.pexels.com/photos/5379213/pexels-photo-5379213.jpeg",

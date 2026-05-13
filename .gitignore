@@ -19,3 +19,5 @@ app/build/
 .cxx
 local.properties
 .kotlin/
+.idea/vcs.xml
+.idea/inspectionProfiles/
