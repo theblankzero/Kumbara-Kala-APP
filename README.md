@@ -297,23 +297,14 @@ Contributions are welcome and greatly appreciated!
 4. Push to the branch: `git push origin feature/your-feature-name`
 5. Open a **Pull Request**
 
-Please make sure to update tests as appropriate and follow the existing code style.
 
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**. See the [LICENSE](./LICENSE) file for details.
 
 ---
 
 ## 📬 Contact
 
-**Project Maintainer** — [Your Name](mailto:your@email.com)
+**Project Maintainer** — [Mohammed al fayad](mailto:mohammedalfayad4276@email.com)
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Instagram: [@kumbarakala](https://instagram.com/kumbarakala)
-- Website: [kumbarakala.in](https://kumbarakala.in)
 
 ---
 
